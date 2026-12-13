@@ -1,4 +1,4 @@
-SERVER_NAME=website.com
-SERVER_PORT=8080
-ENVIRONMENT=production
-DEBUG=false
+SERVER_NAME=website.local
+SERVER_PORT=3000
+ENVIRONMENT=development
+DEBUG=true
