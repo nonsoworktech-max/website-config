@@ -1,0 +1,4 @@
+SERVER_NAME=website.local
+SERVER_PORT=3000
+ENVIRONMENT=development
+DEBUG=true
